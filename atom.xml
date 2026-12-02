@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">
+  <title>Blog de ArtechSupply</title>
+  <subtitle>Tecnología emergente en animación y concept art</subtitle>
+  <link href="https://TU-USUARIO.github.io/ArtechSupply/atom.xml" rel="self" type="application/atom+xml"/>
+  <link href="https://TU-USUARIO.github.io/ArtechSupply/html/blog.html" rel="alternate" type="text/html"/>
+  <id>https://TU-USUARIO.github.io/ArtechSupply/</id>
+  <updated>2026-11-27T10:00:00+01:00</updated>
+  <author>
+    <name>ArtechSupply</name>
+  </author>
+
+  <entry>
+    <title>IA generativa en el concept art: oportunidades y límites</title>
+    <link href="https://TU-USUARIO.github.io/ArtechSupply/html/articulo-ia-generativa.html" rel="alternate" type="text/html"/>
+    <id>https://TU-USUARIO.github.io/ArtechSupply/html/articulo-ia-generativa.html</id>
+    <published>2026-11-27T10:00:00+01:00</published>
+    <updated>2026-11-27T10:00:00+01:00</updated>
+    <category term="Inteligencia artificial"/>
+    <summary>Autoría, derechos, transparencia y uso de la IA generativa en el flujo de trabajo de un concept artist.</summary>
+  </entry>
+
+  <entry>
+    <title>Producción virtual y motores en tiempo real</title>
+    <link href="https://TU-USUARIO.github.io/ArtechSupply/html/articulo-produccion-virtual.html" rel="alternate" type="text/html"/>
+    <id>https://TU-USUARIO.github.io/ArtechSupply/html/articulo-produccion-virtual.html</id>
+    <published>2026-11-20T10:00:00+01:00</published>
+    <updated>2026-11-20T10:00:00+01:00</updated>
+    <category term="Producción virtual"/>
+    <summary>Qué es la producción virtual, cómo funciona un volumen LED y qué significa para los artistas de animación.</summary>
+  </entry>
+</feed>

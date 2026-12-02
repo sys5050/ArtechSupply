@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contacta con ArtechSupply para pedidos, presupuestos y consultas">
+  <title>ArtechSupply | Contacto</title>
+  <link rel="stylesheet" href="../css/estilo.css">
+</head>
+<body>
+  <header>
+    <h1>ArtechSupply</h1>
+    <nav>
+      <a href="../index.html">Inicio</a>
+      <a href="productos.html">Productos</a>
+      <a href="blog.html">Blog</a>
+      <a href="contacto.html">Contacto</a>
+    </nav>
+  </header>
+
+  <main>
+    <section>
+      <article>
+        <h2>Contacto y pedidos</h2>
+        <p>Rellena el formulario para hacer un pedido, pedir un presupuesto o resolver una duda. Los campos marcados con * son obligatorios.</p>
+
+        <form action="contacto.html" method="get">
+
+          <fieldset>
+            <legend>Tus datos</legend>
+
+            <div class="campo">
+              <label for="nombre">Nombre completo *</label>
+              <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required>
+            </div>
+
+            <div class="campo">
+              <label for="email">Correo electrónico *</label>
+              <input type="email" id="email" name="email" placeholder="nombre@correo.com" required>
+            </div>
+
+            <div class="campo">
+              <label for="telefono">Teléfono</label>
+              <input type="tel" id="telefono" name="telefono" placeholder="600 000 000">
+            </div>
+
+            <div class="campo">
+              <label for="pais">País</label>
+              <input type="text" id="pais" name="pais" list="lista-paises" placeholder="Escribe o elige un país">
+              <datalist id="lista-paises">
+                <option value="España">
+                <option value="Reino Unido">
+                <option value="Canadá">
+                <option value="Francia">
+                <option value="Alemania">
+                <option value="México">
+              </datalist>
+            </div>
+          </fieldset>
+
+          <fieldset>
+            <legend>Tu consulta</legend>
+
+            <div class="campo">
+              <label for="motivo">Motivo *</label>
+              <select id="motivo" name="motivo" required>
+                <option value="">Selecciona una opción</option>
+                <option value="pedido">Hacer un pedido</option>
+                <option value="presupuesto">Pedir un presupuesto</option>
+                <option value="soporte">Soporte técnico</option>
+                <option value="otro">Otro</option>
+              </select>
+            </div>
+
+            <p class="etiqueta-grupo">Tipo de cliente *</p>
+            <div class="opcion">
+              <input type="radio" id="cliente-particular" name="cliente" value="particular" required>
+              <label for="cliente-particular">Particular o estudiante</label>
+            </div>
+            <div class="opcion">
+              <input type="radio" id="cliente-freelance" name="cliente" value="freelance">
+              <label for="cliente-freelance">Artista freelance</label>
+            </div>
+            <div class="opcion">
+              <input type="radio" id="cliente-estudio" name="cliente" value="estudio">
+              <label for="cliente-estudio">Estudio o empresa</label>
+            </div>
+
+            <p class="etiqueta-grupo">Me interesa</p>
+            <div class="opcion">
+              <input type="checkbox" id="int-tabletas" name="interes" value="tabletas">
+              <label for="int-tabletas">Tabletas gráficas</label>
+            </div>
+            <div class="opcion">
+              <input type="checkbox" id="int-workstations" name="interes" value="workstations">
+              <label for="int-workstations">Workstations</label>
+            </div>
+            <div class="opcion">
+              <input type="checkbox" id="int-assets" name="interes" value="assets">
+              <label for="int-assets">Assets digitales</label>
+            </div>
+
+            <div class="campo">
+              <label for="cantidad">Cantidad de unidades</label>
+              <input type="number" id="cantidad" name="cantidad" min="1" max="50" value="1">
+            </div>
+
+            <div class="campo">
+              <label for="fecha">Fecha en la que lo necesitas</label>
+              <input type="date" id="fecha" name="fecha">
+            </div>
+
+            <div class="campo">
+              <label for="mensaje">Mensaje *</label>
+              <textarea id="mensaje" name="mensaje" rows="5" placeholder="Cuéntanos qué necesitas" required></textarea>
+            </div>
+          </fieldset>
+
+          <div class="opcion">
+            <input type="checkbox" id="privacidad" name="privacidad" required>
+            <label for="privacidad">Acepto la política de privacidad *</label>
+          </div>
+
+          <div class="botones">
+            <button type="submit" class="boton">Enviar</button>
+            <button type="reset" class="boton secundario">Borrar</button>
+          </div>
+        </form>
+      </article>
+
+      <article>
+        <h2>Otros medios de contacto</h2>
+        <address>
+          ArtechSupply<br>
+          Córdoba, España<br>
+          Correo: <a href="mailto:tienda@artechsupply.example">tienda@artechsupply.example</a>
+        </address>
+        <p>Consulta también nuestras páginas de <a href="productos.html">productos</a> y de <a href="blog.html">blog</a>.</p>
+      </article>
+    </section>
+
+    <aside>
+      <h2>Menú lateral</h2>
+      <nav>
+        <a href="tabletas.html">Tabletas</a>
+        <a href="workstations.html">Workstations</a>
+        <a href="assets-digitales.html">Assets digitales</a>
+      </nav>
+    </aside>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 ArtechSupply</p>
+  </footer>
+</body>
+</html>

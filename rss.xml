@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Blog de ArtechSupply</title>
+    <link>https://TU-USUARIO.github.io/ArtechSupply/html/blog.html</link>
+    <description>Tecnología emergente en animación y concept art: IA generativa, producción virtual y hardware para artistas.</description>
+    <language>es-es</language>
+    <lastBuildDate>Fri, 27 Nov 2026 10:00:00 +0100</lastBuildDate>
+    <atom:link href="https://TU-USUARIO.github.io/ArtechSupply/rss.xml" rel="self" type="application/rss+xml"/>
+
+    <item>
+      <title>IA generativa en el concept art: oportunidades y límites</title>
+      <link>https://TU-USUARIO.github.io/ArtechSupply/html/articulo-ia-generativa.html</link>
+      <guid isPermaLink="true">https://TU-USUARIO.github.io/ArtechSupply/html/articulo-ia-generativa.html</guid>
+      <pubDate>Fri, 27 Nov 2026 10:00:00 +0100</pubDate>
+      <category>Inteligencia artificial</category>
+      <description>Autoría, derechos, transparencia y uso de la IA generativa en el flujo de trabajo de un concept artist.</description>
+    </item>
+
+    <item>
+      <title>Producción virtual y motores en tiempo real</title>
+      <link>https://TU-USUARIO.github.io/ArtechSupply/html/articulo-produccion-virtual.html</link>
+      <guid isPermaLink="true">https://TU-USUARIO.github.io/ArtechSupply/html/articulo-produccion-virtual.html</guid>
+      <pubDate>Fri, 20 Nov 2026 10:00:00 +0100</pubDate>
+      <category>Producción virtual</category>
+      <description>Qué es la producción virtual, cómo funciona un volumen LED y qué significa para los artistas de animación.</description>
+    </item>
+  </channel>
+</rss>
