@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Podcast de ArtechSupply</title>
+    <link>https://sys5050.github.io/ArtechSupply/html/podcast.html</link>
+    <description>Conversaciones sobre tecnología y arte para artistas de animación y concept art.</description>
+    <language>es-es</language>
+    <lastBuildDate>Mon, 30 Nov 2026 10:00:00 +0100</lastBuildDate>
+    <atom:link href="https://sys5050.github.io/ArtechSupply/podcast.xml" rel="self" type="application/rss+xml"/>
+
+    <item>
+      <title>¿Devalúa la tecnología el valor del arte?</title>
+      <link>https://sys5050.github.io/ArtechSupply/html/podcast.html</link>
+      <guid isPermaLink="false">artechsupply-podcast-episodio-1</guid>
+      <pubDate>Mon, 30 Nov 2026 10:00:00 +0100</pubDate>
+      <category>Tecnología y arte</category>
+      <description>En este episodio exploramos cómo la tecnología está transformando el mundo del arte y si esto está devaluando el valor del trabajo artístico.</description>
+      <enclosure url="https://sys5050.github.io/ArtechSupply/audios/episodio-1.m4a" length="4272128" type="audio/mp4"/>
+    </item>
+  </channel>
+</rss>
