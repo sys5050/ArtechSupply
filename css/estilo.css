@@ -480,3 +480,134 @@ h1, h2, h3, h4 {
   font-family: "Rajdhani", Arial, Helvetica, sans-serif;
   letter-spacing: 0.5px;
 }
+
+/* ===== NUEVOS CAMPOS DE FORMULARIO ===== */
+input[type="url"],
+input[type="time"] {
+  width: 100%;
+  padding: 0.6rem;
+  background-color: var(--fondo);
+  color: var(--texto);
+  border: 1px solid var(--borde);
+  border-radius: 6px;
+  font: inherit;
+  color-scheme: dark;
+}
+
+input[type="range"] {
+  width: 100%;
+  accent-color: var(--acento);
+}
+
+input[type="color"] {
+  width: 4rem;
+  height: 2.4rem;
+  padding: 0;
+  background: transparent;
+  border: 1px solid var(--borde);
+  border-radius: 6px;
+  cursor: pointer;
+}
+/* ===== COLUMNAS, MEDIDORES Y PROGRESO ===== */
+col.col-precio {
+  background-color: rgba(255, 27, 45, 0.1);
+}
+
+.medidor {
+  margin-bottom: 0.8rem;
+}
+
+meter,
+progress {
+  display: block;
+  width: 100%;
+  height: 1.2rem;
+}
+
+progress {
+  accent-color: var(--acento);
+}
+/* ===== TEXTO TÉCNICO Y CITAS ===== */
+kbd {
+  background-color: var(--fondo);
+  border: 1px solid var(--borde);
+  border-bottom-width: 3px;
+  border-radius: 4px;
+  padding: 0.1rem 0.45rem;
+  font-family: Consolas, "Courier New", monospace;
+  font-size: 0.9rem;
+}
+
+blockquote {
+  margin: 1rem 0;
+  padding: 0.8rem 1.2rem;
+  border-left: 4px solid var(--acento);
+  background-color: var(--fondo);
+  color: var(--texto-suave);
+  font-style: italic;
+}
+
+q {
+  color: var(--acento-hover);
+}
+
+dfn {
+  font-weight: bold;
+  font-style: normal;
+  color: var(--acento-hover);
+}
+
+pre {
+  margin-top: 0.8rem;
+  padding: 1rem;
+  background-color: var(--fondo);
+  border: 1px solid var(--borde);
+  border-radius: 8px;
+  overflow-x: auto;
+  line-height: 1.4;
+}
+/* ===== DETALLES DE TEXTO ===== */
+.etiqueta {
+  display: inline-block;
+  padding: 0 0.5rem;
+  background-color: var(--acento);
+  color: #fff;
+  border-radius: 4px;
+  font-size: 0.8rem;
+  font-weight: bold;
+}
+
+s {
+  color: var(--texto-suave);
+}
+
+small {
+  color: var(--texto-suave);
+}
+
+hr {
+  border: none;
+  border-top: 1px solid var(--borde);
+  margin: 1rem 0;
+}
+
+sub,
+sup {
+  font-size: 0.75em;
+}
+/* ===== CAMPO DE CONTRASEÑA ===== */
+input[type="password"] {
+  width: 100%;
+  padding: 0.6rem;
+  background-color: var(--fondo);
+  color: var(--texto);
+  border: 1px solid var(--borde);
+  border-radius: 6px;
+  font: inherit;
+  color-scheme: dark;
+}
+
+#mensaje-acceso {
+  margin-top: 0.8rem;
+  color: var(--texto-suave);
+}

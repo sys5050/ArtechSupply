@@ -110,6 +110,21 @@
               <input type="date" id="fecha" name="fecha">
             </div>
 
+             <div class="campo">
+              <label for="presupuesto">Presupuesto aproximado (de 0 a 5000 €)</label>
+              <input type="range" id="presupuesto" name="presupuesto" min="0" max="5000" step="100" value="1000">
+            </div>
+
+            <div class="campo">
+              <label for="color">Color preferido para tus accesorios</label>
+              <input type="color" id="color" name="color" value="#ff1b2d">
+            </div>
+
+            <div class="campo">
+              <label for="hora">Hora a la que prefieres que te contactemos</label>
+              <input type="time" id="hora" name="hora" value="10:00">
+            </div>
+
             <div class="campo">
               <label for="mensaje">Mensaje *</label>
               <textarea id="mensaje" name="mensaje" rows="5" placeholder="Cuéntanos qué necesitas" required></textarea>
@@ -125,6 +140,25 @@
             <button type="submit" class="boton">Enviar</button>
             <button type="reset" class="boton secundario">Borrar</button>
           </div>
+        </form>
+      </article>
+
+      <article>
+        <h2>Acceso de clientes (demostración)</h2>
+        <p>Maqueta del acceso a la zona de clientes. No está conectada a ningún servidor, así que no escribas contraseñas reales.</p>
+        <form id="form-acceso">
+          <div class="campo">
+            <label for="usuario">Usuario</label>
+            <input type="text" id="usuario" name="usuario" autocomplete="username" required>
+          </div>
+          <div class="campo">
+            <label for="clave">Contraseña (mínimo 8 caracteres)</label>
+            <input type="password" id="clave" name="clave" minlength="8" autocomplete="current-password" required>
+          </div>
+          <div class="botones">
+            <button type="submit" class="boton">Entrar</button>
+          </div>
+          <p id="mensaje-acceso" role="status"></p>
         </form>
       </article>
 
@@ -152,5 +186,6 @@
   <footer>
     <p>&copy; 2026 ArtechSupply</p>
   </footer>
+    <script src="../js/acceso.js"></script>
 </body>
 </html>
