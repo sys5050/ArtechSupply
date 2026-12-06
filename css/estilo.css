@@ -457,3 +457,26 @@ figure.sin-borde img {
   border: none;
   border-radius: 0;
 }
+details h3,
+details h4 {
+  margin-top: 1rem;
+  margin-bottom: 0.3rem;
+}
+
+details h4 {
+  font-size: 1rem;
+  color: var(--texto);
+}
+/* ===== TIPOGRAFÍA PROPIA ===== */
+@font-face {
+  font-family: "Rajdhani";
+  src: url("../fuentes/Rajdhani-Bold.ttf") format("truetype");
+  font-weight: bold;
+  font-style: normal;
+  font-display: swap;
+}
+
+h1, h2, h3, h4 {
+  font-family: "Rajdhani", Arial, Helvetica, sans-serif;
+  letter-spacing: 0.5px;
+}
