@@ -448,3 +448,12 @@ video {
   border: 1px solid var(--borde);
   border-radius: 8px;
 }
+/* ===== IMAGEN SIN BORDE (PNG TRANSPARENTE) ===== */
+figure.sin-borde img {
+  display: block;
+  margin: 0 auto;
+  max-height: 360px;
+  object-fit: contain;
+  border: none;
+  border-radius: 0;
+}
