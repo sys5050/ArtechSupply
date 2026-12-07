@@ -611,3 +611,20 @@ input[type="password"] {
   margin-top: 0.8rem;
   color: var(--texto-suave);
 }
+/* ===== LOGOTIPO ===== */
+.marca {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  color: var(--texto);
+}
+
+.marca:hover {
+  text-decoration: none;
+  color: var(--texto);
+}
+
+.marca img {
+  height: 40px;
+  width: auto;
+}
