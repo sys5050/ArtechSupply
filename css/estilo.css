@@ -628,3 +628,91 @@ input[type="password"] {
   height: 40px;
   width: auto;
 }
+/* ===== ADAPTACIÓN A TABLETAS Y MÓVILES ===== */
+@media (max-width: 800px) {
+  header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.6rem;
+    padding: 1rem;
+  }
+
+  header nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.3rem 1rem;
+  }
+
+  header nav a {
+    margin-left: 0;
+  }
+
+  main {
+    flex-direction: column;
+    margin: 1rem auto;
+  }
+
+  aside {
+    align-self: stretch;
+  }
+
+  article {
+    padding: 1rem;
+  }
+}
+
+@media (max-width: 600px) {
+  header h1 {
+    font-size: 1.3rem;
+  }
+
+  .marca img {
+    height: 32px;
+  }
+
+  .galeria {
+    flex-direction: column-reverse;
+  }
+
+  .miniaturas {
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+
+  .zoom {
+    height: 260px;
+  }
+
+  table {
+    display: block;
+    overflow-x: auto;
+  }
+
+  th,
+  td {
+    padding: 0.5rem;
+    font-size: 0.9rem;
+  }
+
+  .botones {
+    flex-direction: column;
+  }
+
+  .boton {
+    width: 100%;
+  }
+
+  iframe.mapa {
+    height: 260px;
+  }
+}
+
+@media (hover: none) {
+  .zoom {
+    cursor: default;
+  }
+
+  .zoom:hover img {
+    transform: none;
+  }
+}
